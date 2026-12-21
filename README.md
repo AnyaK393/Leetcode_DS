@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AnyaK393/Leetcode_DS/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/AnyaK393/Leetcode_DS/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnyaK393/Leetcode_DS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/AnyaK393/Leetcode_DS/tree/master/0088-merge-sorted-array) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AnyaK393/Leetcode_DS/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/AnyaK393/Leetcode_DS/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/AnyaK393/Leetcode_DS/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/AnyaK393/Leetcode_DS/tree/master/0020-valid-parentheses) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AnyaK393/Leetcode_DS/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/AnyaK393/Leetcode_DS/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/AnyaK393/Leetcode_DS/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AnyaK393/Leetcode_DS/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -623,4 +626,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnyaK393/Leetcode_DS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/AnyaK393/Leetcode_DS/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
